@@ -1,0 +1,53 @@
+{
+  "name": "pdf-metadata-scrub",
+  "version": "0.1.0",
+  "description": "Zero-dependency lossless PDF metadata & XMP packet auditor and in-place binary scrubber for Node.js, Workers, and browsers (preserves exact xref byte offsets, vector text, hyperlinks, and bookmarks).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "pdf-metadata-scrub": "bin/cli.mjs"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "pdf-metadata",
+    "xmp",
+    "privacy",
+    "metadata-removal",
+    "sanitize-pdf",
+    "zero-dependency",
+    "cli"
+  ],
+  "author": "NextChai",
+  "license": "MIT",
+  "homepage": "https://moremoretools.com/remove-pdf-metadata/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nextCY/pdf-metadata-scrub.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nextCY/pdf-metadata-scrub/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
