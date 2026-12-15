@@ -29,17 +29,25 @@ Most PDF sanitizers re-serialize the entire object graph, shifting byte offsets 
 
 ---
 
+## Installation
+
+```bash
+npm install pdf-metadata-scrub
+```
+
+---
+
 ## CLI Usage
 
 ```bash
 # Audit /Info keys, uncompressed XMP byte count, and trailer /ID without modifying the file
-node ./bin/cli.mjs --audit document.pdf
+npx pdf-metadata-scrub --audit document.pdf
 
 # Scrub metadata losslessly in-place into a clean copy
-node ./bin/cli.mjs document.pdf -o document-clean.pdf
+npx pdf-metadata-scrub document.pdf -o document-clean.pdf
 
 # Emit structured JSON before/after audit report
-node ./bin/cli.mjs document.pdf -o document-clean.pdf --json
+npx pdf-metadata-scrub document.pdf -o document-clean.pdf --json
 ```
 
 ---
